@@ -20,7 +20,7 @@ export default function Home() {
           </div>
         </div>
         <div className="heroImage" aria-hidden="true">
-          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=85" alt="" />
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWBsgXnKgyyRYTn3WAx7bzoMqCrkgXvt18YA&s?auto=format&fit=crop&w=1200&q=85" alt="" />
           <div className="rescueNote">
             <ChefHat size={22} />
             <span>Too salty? Add potato, cream, or unsalted liquid slowly.</span>
